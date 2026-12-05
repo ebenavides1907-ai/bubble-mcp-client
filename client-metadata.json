@@ -1,0 +1,11 @@
+{
+  "client_id": "https://ebenavides1907-ai.github.io/bubble-mcp-client/client-metadata.json",
+  "client_name": "Antigravity Bubble MCP",
+  "redirect_uris": [
+    "http://localhost:3334/oauth/callback",
+    "http://127.0.0.1:3334/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
